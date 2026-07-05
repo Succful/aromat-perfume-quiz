@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Parfum Quiz — тренажёр по парфюмерии</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="stat stat--correct" id="correctStat">
+        <span class="stat__icon">✅</span>
+        <span class="stat__value" id="correctCountEl">0</span>
+      </div>
+      <div class="stat stat--question" id="questionStat">
+        Вопрос <span id="questionNumberEl">#1</span>
+      </div>
+    </header>
+
+    <main class="stage" id="stage">
+      <section class="card" id="card">
+        <h1 class="card__title" id="cardTitle">Загрузка…</h1>
+
+        <div class="card__image-wrap">
+          <img class="card__image" id="cardImage" src="" alt="Аромат" />
+        </div>
+
+        <div class="card__perfume-name" id="perfumeName"></div>
+
+        <div class="options" id="options"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
